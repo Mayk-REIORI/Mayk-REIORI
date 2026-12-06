@@ -2,7 +2,7 @@
 
 Olá! Eu sou o Mayk, de Barueri/SP.
 
-Sou atendente, entusiasta de tecnologia, e estou aprendendo a criar aplicativos com inteligência artificial.
+Sou entusiasta de tecnologia, e estou aprendendo a criar aplicativos com inteligência artificial.
 
 ## O que eu faço
 
