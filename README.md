@@ -22,7 +22,7 @@ Aplicativo para buscar vagas de emprego, com busca por cargo, cidade e tipo, vag
 
 - **MAREIORI** — base dos meus projetos
 - **IOPI** — Inteligência Operacional e Programas Integrados, assinatura dos meus aplicativos
-- **YKIO** — conteúdo e canais, incluindo o Clipio Play
+- **YKIO** — conteúdo e canais
 
 ## Aprendendo agora
 
