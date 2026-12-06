@@ -30,6 +30,12 @@ Aplicativo para buscar vagas de emprego, com busca por cargo, cidade e tipo, vag
 - HTML, CSS e JavaScript
 - Ferramentas gratuitas e low-code
 
+## O que estou buscando
+
+Estou buscando trabalho na área de tecnologia.
+
+Quero muito entrar na área de QA e Salesforce.
+
 ## Contato
 
 Estou aberto a oportunidades de trabalho, freelas de atendimento e colaborações em projetos.
