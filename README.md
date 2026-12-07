@@ -5,7 +5,6 @@ Olá! Eu sou o Mayk, de Barueri/SP.
 Sou entusiasta de tecnologia, e estou aprendendo a criar aplicativos com inteligência artificial.
 
 ## O que estou fazendo agora
-
 - Aprendendo a criar aplicativos com inteligência artificial
 - HTML, CSS e JavaScript
 - Ferramentas gratuitas e low-code
@@ -32,18 +31,6 @@ Vendokio é o aplicativo de vendas e PDV que conversa com o Gestokio, com caixa,
 - **MAREIORI** — base dos meus projetos
 - **IOPI** — Inteligência Operacional e Programas Integrados, assinatura dos meus aplicativos
 - **YKIO** — conteúdo e canais
-
-## Aprendendo agora
-
-- Desenvolvimento de aplicativos com inteligência artificial
-- HTML, CSS e JavaScript
-- Ferramentas gratuitas e low-code
-
-## O que estou buscando
-
-Estou buscando trabalho na área de tecnologia.
-
-Quero muito entrar na área de QA e Salesforce.
 
 ## Contato
 
