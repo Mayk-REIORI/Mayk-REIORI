@@ -12,8 +12,8 @@ Sou entusiasta de tecnologia, e estou aprendendo a criar aplicativos com intelig
 
 ## Meus projetos
 
-### App de Gestação
-Aplicativo de acompanhamento da gestação, feito primeiro para mim e para minha esposa, Jennifer. Acompanha a gestação semana a semana, com tamanho e desenvolvimento do bebê, calendário, saúde da mãe, diário, lembretes, documentos, chat da família e emergência. Tudo privado por padrão, com a mãe controlando o que compartilha com o parceiro.
+### Life+ Pregnancy
+Life+ Pregnancy é um aplicativo de acompanhamento da gestação, feito primeiro para mim e para minha esposa, Jennifer. Acompanha a gestação semana a semana, com tamanho e desenvolvimento do bebê, calendário, saúde da mãe, diário, lembretes, documentos, chat da família e emergência. Tudo privado por padrão, com a mãe controlando o que compartilha com o parceiro.
 
 ### App de Vagas
 Aplicativo para buscar vagas de emprego, com busca por cargo, cidade e tipo, vagas salvas e acompanhamento da candidatura.
