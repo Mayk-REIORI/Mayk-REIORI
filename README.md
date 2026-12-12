@@ -1,76 +1,55 @@
 # Mayk Renan Iopi Ribeiro
 
-Olá! Eu sou o Mayk, de Barueri/SP.
+Desenvolvedor Full Stack em evolução, focado em aplicativos, sistemas web, SaaS, APIs e automação com IA.
 
-Sou autodidata em tecnologia e aprendo na prática, construindo projetos reais. Meu objetivo é entrar na área de TI e crescer dentro dela, com trabalho, aprendizado contínuo e projetos que resolvem problemas de verdade.
+Crio soluções práticas para pequenos negócios: estoque e vendas, catálogo online, agendamento, automação e plataformas de busca com inteligência artificial.
 
-## Sobre mim
+## Serviços
 
-- Autodidata: aprendo construindo aplicativos e sistemas reais, com apoio de ferramentas de inteligência artificial.
-- Iniciei o curso de ADS na UNIFATECIE em janeiro de 2025. O curso está trancado no momento por motivos financeiros.
-- Não tenho diploma de ADS ou GTI — meu diferencial é o portfólio e a prática.
-- Busco uma oportunidade para começar na área de TI, em qualquer área, e evoluir com experiência real de trabalho.
+- Aplicativos e sistemas web
+- Sistema de estoque e vendas
+- Catálogo de vendas online
+- Agendamento online
+- Automação com IA
+- Design e artes
+- Gestão de mídias sociais
+- Tráfego pago
 
-## O que estou fazendo agora
+## Projetos em destaque
 
-- Aprendendo a criar aplicativos com inteligência artificial.
-- Trabalhando com o Hugging Face ([IROINAKY](https://huggingface.co/IROINAKY)), usando modelos de IA para texto, imagem, vídeo, 3D e detecção de objetos.
-- Criando cortes de vídeo para Reels, Shorts e TikTok, com legendas automáticas e formato vertical 9:16.
-- Desenvolvendo os aplicativos Life+ Pregnancy, Gestokio, Vendokio e App de Vagas.
-- Explorando novas ideias de projetos com IA, vídeo e aplicativos.
+### Sistema de Estoque e Vendas
+Gestão de produtos, estoque, PDV, validade por lotes, fiado, relatórios e leitura de código de barras pela câmera.
 
-## Habilidades
+### Catálogo de Vendas Online
+Catálogo para pequenos negócios, com produtos, sacola, pedidos pelo WhatsApp, arte do produto e assistente de respostas prontas.
 
-- HTML, CSS e JavaScript
-- Criação de aplicativos com inteligência artificial
-- Ferramentas gratuitas e low-code
-- Modelos do Hugging Face para texto, imagem, vídeo, 3D e detecção de objetos
-- GitHub
-- Criação e edição de vídeos curtos, com legendas automáticas
+### Agendamento para Barbearia
+Cliente agenda pelo link; a loja controla agenda, barbeiros, serviços, fila de espera, pacotes e financeiro.
 
-**Interesses:** QA e Salesforce — áreas nas quais tenho interesse e estou aberto a aprender e atuar.
+### Busca IA Safe
+Versão com filtro de conteúdo +18 para encontrar ferramentas de inteligência artificial por texto e categoria.
+https://iroinaky-achaia-safe.static.hf.space
 
-## Meus projetos
+### Plataforma de Busca de Inteligência Artificial
+Versão sem filtro de conteúdo. Use com responsabilidade. O desenvolvedor não se responsabiliza pelo uso da plataforma nem pelo conteúdo, limites, disponibilidade ou funcionamento das IAs de terceiros hospedadas no Hugging Face.
+https://iroinaky-achaia.static.hf.space
 
-### Life+ Pregnancy
+## Portfólio
 
-Life+ Pregnancy é um aplicativo de acompanhamento da gestação, feito primeiro para mim e para minha esposa, Jennifer. Acompanha a gestação semana a semana, com tamanho e desenvolvimento do bebê, calendário, saúde da mãe, diário, lembretes, documentos, chat da família e emergência. Tudo privado por padrão, com a mãe controlando o que compartilha com o parceiro.
+Veja as demonstrações dos aplicativos:
+https://muse.ai/s/portfolio-de-apps-xob6wv1pxhnl6/EOmFPZY8AtCuzbFKXj3vpvhMzkJ0qOj6Rb6ePy-iM2o
 
-### App de Vagas
+## Tecnologias
 
-Aplicativo para buscar vagas de emprego, com busca por cargo, cidade e tipo, vagas salvas e acompanhamento da candidatura.
+HTML, CSS, JavaScript, TypeScript, React, React Native, Node.js, Python, Kotlin, APIs, Firebase, Hugging Face e automação com IA.
 
-### Gestokio
+## Sobre
 
-Gestokio é um sistema de gestão de produtos e estoque, com cadastro de produtos, controle de estoque, códigos de barras e QR Code, e integração com o app de vendas.
+Tenho experiência com atendimento ao cliente por chat, e-mail e WhatsApp e estou construindo minha trajetória em tecnologia com projetos reais e portfólio prático. Iniciei Análise e Desenvolvimento de Sistemas em 2025; o curso está trancado no momento.
 
-### Vendokio - Controle de Vendas
-
-Vendokio é o aplicativo de vendas e PDV que conversa com o Gestokio, com caixa, pedidos, clientes e catálogo online.
-
-## Projetos em planejamento
-
-Os projetos abaixo estão em planejamento ou em desenvolvimento. Ainda não são produtos finalizados:
-
-- **Achaí** — projeto para localizar qualquer coisa pela descrição.
-- **App de séries e filmes** — em planejamento.
-- **Canal infantil com frutas 3D** — em planejamento.
-- **Mapa de Leonida (GTA 6)** — em planejamento.
-- **Controle remoto e acesso remoto** — em planejamento.
-
-## Marcas
-
-- **MAREIORI** — base dos meus projetos
-- **IOPI** — Inteligência Operacional e Programas Integrados, assinatura dos meus aplicativos
-- **YKIO** — conteúdo e canais
-
-## Aberto a oportunidades
-
-Estou aberto a oportunidades júnior e de nível inicial em TI, estágios, freelance e colaborações, em qualquer área de TI. Quero aprender, contribuir com projetos reais e construir minha carreira na área.
+Aberto a projetos freelance, oportunidades em tecnologia e colaborações.
 
 ## Contato
 
-- GitHub: [Mayk-REIORI](https://github.com/Mayk-REIORI)
-- Hugging Face: [IROINAKY](https://huggingface.co/IROINAKY)
-
-Estou aberto a oportunidades de trabalho e colaborações em projetos.
+- GitHub: https://github.com/Mayk-REIORI
+- Hugging Face: https://huggingface.co/IROINAKY
