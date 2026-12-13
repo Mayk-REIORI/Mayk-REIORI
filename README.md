@@ -26,6 +26,26 @@ Catálogo para pequenos negócios, com produtos, sacola, pedidos pelo WhatsApp, 
 ### Agendamento para Barbearia
 Cliente agenda pelo link; a loja controla agenda, barbeiros, serviços, fila de espera, pacotes e financeiro.
 
+### CRM de Captação e Automação
+Leads centralizados em funil visual, histórico de atendimento, tarefas de follow-up e automação de mensagens para não perder oportunidades.
+https://github.com/Mayk-REIORI/crm-captacao-automacao
+
+### Sistema de Venda de Ingressos
+Venda de ingressos por lotes, ingresso digital com QR Code, check-in na portaria e relatórios de vendas e presença.
+https://github.com/Mayk-REIORI/venda-de-ingressos
+
+### Cardápio Digital
+Cardápio online sempre atualizado, com sacola de pedido e envio organizado pelo WhatsApp para restaurantes e delivery.
+https://github.com/Mayk-REIORI/cardapio-digital
+
+### Site de Saúde
+Site profissional para clínicas e profissionais de saúde, com serviços, equipe, localização e agendamento pelo WhatsApp.
+https://github.com/Mayk-REIORI/site-de-saude
+
+### Sistema de Gestão para Comércio e Assistência Técnica
+Clientes, estoque, ordens de serviço, orçamentos e financeiro em um só sistema para lojas que vendem e prestam assistência.
+https://github.com/Mayk-REIORI/sistema-gestao-comercio-assistencia
+
 ### Busca IA Safe
 Versão com filtro de conteúdo +18 para encontrar ferramentas de inteligência artificial por texto e categoria.
 https://iroinaky-achaia-safe.static.hf.space
